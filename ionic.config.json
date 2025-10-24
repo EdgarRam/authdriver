@@ -1,0 +1,7 @@
+{
+  "name": "authdriver",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
