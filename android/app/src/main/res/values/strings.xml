@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">authdriver</string>
+    <string name="title_activity_main">authdriver</string>
+    <string name="package_name">io.arkik.authdriver.dev</string>
+    <string name="custom_url_scheme">io.arkik.authdriver.dev</string>
+</resources>
